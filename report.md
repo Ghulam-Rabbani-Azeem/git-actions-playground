@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### \"Banned...from the mortal coil.\"\n\n![Meme](https://i.redd.it/b33ifcofri4i1.png)\n\n[View on Reddit](https://redd.it/1y8aji1)"
+"### me_irl\n\n![Meme](https://i.redd.it/ljd4xlzgmq4i1.png)\n\n[View on Reddit](https://redd.it/1y9656y)"
