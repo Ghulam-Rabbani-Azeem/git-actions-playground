@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### me_irl\n\n![Meme](https://i.redd.it/ljd4xlzgmq4i1.png)\n\n[View on Reddit](https://redd.it/1y9656y)"
+"### Laugh at the company\n\n![Meme](https://i.redd.it/37b4sw3k914i1.png)\n\n[View on Reddit](https://redd.it/1y6dhhm)"
