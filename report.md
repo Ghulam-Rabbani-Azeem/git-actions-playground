@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Love thy idiot\n\n![Meme](https://i.redd.it/lzo26i1cna6i1.gif)\n\n[View on Reddit](https://redd.it/1yfs0id)"
+"### That moment you forgot to cancel the trialWe\n\n![Meme](https://i.redd.it/5abvrabgwl6i1.png)\n\n[View on Reddit](https://redd.it/1yh269e)"
