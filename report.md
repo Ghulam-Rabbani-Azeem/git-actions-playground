@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Valentine's Day 2007 or 2008\n\n![Meme](https://i.redd.it/5uv6i7neeg7i1.png)\n\n[View on Reddit](https://redd.it/1yke4vc)"
+"### This is what a family gathering for the Christmas holidays looks like.\n\n![Meme](https://i.redd.it/nh9v50alxp7i1.png)\n\n[View on Reddit](https://redd.it/1ylfbxs)"
