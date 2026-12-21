@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Hungry mind is clouded mind\n\n![Meme](https://i.redd.it/kr3u40eufw7i1.png)\n\n[View on Reddit](https://redd.it/1ym6ibt)"
+"### Doominator\n\n![Meme](https://i.redd.it/m3nopiutqx8i1.gif)\n\n[View on Reddit](https://redd.it/1yqacpt)"
