@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Doominator\n\n![Meme](https://i.redd.it/m3nopiutqx8i1.gif)\n\n[View on Reddit](https://redd.it/1yqacpt)"
+"### I'm going to hit the 25 muted subs limit any day now\n\n![Meme](https://i.redd.it/u0f0d05twr7i1.gif)\n\n[View on Reddit](https://redd.it/1yloqkp)"
